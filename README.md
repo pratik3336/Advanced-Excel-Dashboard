@@ -1,10 +1,9 @@
-<h1 align="center">
-<img src="https://github.com/Karim-Medlej/Karim-Medlej/blob/main/gb.jpg" width="5%" height="5%">
-</h1>
-
 <h1 align="center">Advanced Interactive Dashboard Creation Using Excel</h1>
 
 The goal of this project was to develop an advanced Excel dashboard that facilitates data analysis and visualization for coffee sales. Specifically, we aimed to compare sales across different coffee types using interactive features.
+
+<img width="1108" height="514" alt="Screenshot 2026-02-06 at 4 51 33 PM" src="https://github.com/user-attachments/assets/b31c517e-05fa-4b4f-8e40-25f80eb49a34" />
+
 
 Key Components:
 
@@ -39,49 +38,3 @@ This concise summary captures all the steps I took to build this advanced Excel 
 - **Insert Slicers + Formatting**: This allows users to filter data easily.
 - **Updating the Pivot Table Data Source**: Ensured data remained up-to-date.
 - **Building the Dashboard**: Assembled all components into a cohesive and informative dashboard.
-
- <h1 align="center">
-<img src="https://github.com/Karim-Medlej/Karim-Medlej/blob/main/esp.jpg" width="5%" height="5%">
-</h1>
-
-<h1 align="center">Creación Avanzada de Dashboard Interactivo usando Excel</h1>
-
-El objetivo de este proyecto fue desarrollar un panel avanzado de Excel que facilite el análisis de datos y la visualización para la venta de café. Específicamente, nuestro objetivo era comparar las ventas a través de diferentes tipos de café utilizando características interactivas.
-
-Componentes Clave:
-
-Panel de control interactivo:
-Diseñé un panel intuitivo y fácil de usar que permite a las partes interesadas explorar dinámicamente los datos de ventas de café. El panel incluye varios elementos visuales, como tablas y gráficos para presentar información relevante.
-
-Visualización de la línea de tiempo:
-Para proporcionar contexto y rastrear tendencias, incorporé una función de cronología. Los usuarios pueden filtrar los datos por períodos de tiempo específicos (por ejemplo, meses o años) para observar los patrones de ventas a lo largo del tiempo.
-
-Slicers:
-Los slicers actúan como filtros interactivos que permiten a los usuarios cortar y cortar los datos según criterios específicos. Implementé slicers para tipos de café, regiones o cualquier otra dimensión relevante. Los usuarios pueden seleccionar o deseleccionar fácilmente las opciones para refinar su análisis.
-
-Mejora de la toma de decisiones:
-Las partes interesadas pueden tomar decisiones informadas basadas en información en tiempo real del panel de control.
-
-Eficiencia: 
-Las funciones interactivas optimizan la exploración de datos y reducen el esfuerzo manual.
-
-Atractivo visual:
-El panel de control bien diseñado mejora la experiencia del usuario.
-
-Conclusión: 
-El panel avanzado de Excel que he creado sirve como una poderosa herramienta para analizar los datos de ventas de café. Su naturaleza interactiva permite a los usuarios explorar tendencias, identificar oportunidades y optimizar estrategias.
-
-Este resumen conciso captura todos los pasos que tomé para construir este dashboard avanzado de Excel:
-
-- **XLOOKUP** y **INDEX MATCH**: Aproveché estas potentes funciones para la recuperación y búsqueda de datos eficiente.
-- **Fórmula de multiplicación para ventas**: Calculé las cifras de ventas usando una fórmula de multiplicación.
-- **Múltiples funciones IF**: Empleé lógica condicional para manejar varios escenarios.
-- **Formato de fecha**: Me aseguré de que las fechas se mostraran de forma coherente y clara.
-- **Formato de números**: Formateé números para mayor legibilidad y precisión.
-- **Buscar duplicados**: Identifiqué y administré los registros duplicados.
-- **Convertir rango a tabla**: Transformé los datos en una tabla estructurada para una mejor organización.
-- **Tablas dinámicas y gráficos dinámicos + Formato**: He creado resúmenes dinámicos y visualizaciones.
-- **Insertar línea de tiempo + Formato**: Mejoré la interactividad añadiendo una línea de tiempo.
-- **Insertar slicers + Formato**: Esto permite a los usuarios filtrar datos fácilmente.
-- **Actualización de la fuente de datos de la tabla dinámica**: Me aseguré de que los datos estuvieran actualizados.
-- **Creación del Dashboard**: Ensamblé todos los componentes en un salpicadero coherente e informativo.
